@@ -138,4 +138,85 @@ costurile operaționale rămân sustenabile.
 ## 8. Financial Resources
 Buget estimativ MVP
 
+<html>
+<body>
+<!--StartFragment--><h1 data-section-id="4dxdzq" data-start="4008" data-end="4039">9. Summary Milestone Schedule</h1>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Milestone | Deadline estimat
+-- | --
+Project approval | Iunie 2026
+Research & architecture | Iulie 2026
+UI/UX design | August 2026
+MVP development start | Septembrie 2026
+Alpha testing | Decembrie 2026
+Beta launch | Februarie 2027
+Public launch | Aprilie 2027
+Community partnerships | Mai 2027
+AI features roadmap | Q3 2027
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
+## 10. Key Stakeholders
+Internal Stakeholders
+fondatori PeViitor;
+echipa dezvoltare;
+creatori de conținut;
+mentori;
+voluntari.
+External Stakeholders
+studenți;
+junior developers;
+companii IT;
+agenții recrutare;
+universități;
+comunități tech;
+sponsori și parteneri.
+
+<html>
+<body>
+<!--StartFragment--><h1 data-section-id="ale1r6" data-start="4714" data-end="4741">11. Overall Project Risks</h1>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Risk | Impact | Mitigation
+-- | -- | --
+Lipsa finanțării | Ridicat | sponsori, granturi, donații
+Lipsa contributorilor | Mediu | open-source community
+Scalabilitate tehnică | Mediu | cloud architecture
+Conținut slab calitativ | Ridicat | review process
+Retenție scăzută | Mediu | gamification/community
+Probleme GDPR | Ridicat | consultanță legală
+Security breaches | Ridicat | audit & best practices
+Burnout echipă | Mediu | roadmap realist
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
+## 12. Final Authorization Statement
+
+Prin acest document se autorizează inițierea proiectului „PeViitor Academy” și alocarea resurselor necesare pentru:
+
+planificare;
+dezvoltare;
+testare;
+lansare operațională.
+
+Acest charter oferă autoritate Project Manager-ului pentru coordonarea activităților și utilizarea resurselor aprobate în vederea atingerii obiectivelor proiectului.
+
+
+## 13. Recomandare structură tehnică pentru MVP
+Stack recomandat
+Frontend: [Next.js](https://nextjs.org/?utm_source=chatgpt.com)
+Backend: [Node.js](https://nodejs.org/?utm_source=chatgpt.com) + [NestJS](https://nestjs.com/?utm_source=chatgpt.com)
+DB: [PostgreSQL](https://www.postgresql.org/?utm_source=chatgpt.com)
+Auth: [Clerk](https://clerk.com/?utm_source=chatgpt.com) sau [Auth0](https://auth0.com/?utm_source=chatgpt.com)
+Hosting: [Vercel](https://vercel.com/?utm_source=chatgpt.com) / [Railway](https://railway.app/?utm_source=chatgpt.com)
+Video: [Cloudflare Stream](https://www.cloudflare.com/products/cloudflare-stream/?utm_source=chatgpt.com)
+Community: [Discord](https://discord.com/?utm_source=chatgpt.com)
+Analytics: [PostHog](https://posthog.com/?utm_source=chatgpt.com)
+
+## 14.Vision Statement
+
+„PeViitor Academy își propune să devină cea mai accesibilă platformă gratuită de dezvoltare profesională tech din România și Europa de Est, conectând educația practică cu oportunitățile reale de carieră.”
 
